@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Swaroop School Result Portal | SHRI SWAROOP PUBLIC SR SEC SCHOOL, BAGAR (2026 - 27)</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter, Playfair Display & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            royal: {
+              950: '#071329',
+              900: '#0c1f44',
+              800: '#132e63',
+              700: '#1b4088',
+            },
+            gold: {
+              400: '#facc15',
+              500: '#eab308',
+              600: '#ca8a04',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Scrollbar & Smooth Transitions */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Official Marksheet Paper Styling */
+    .marksheet-sheet {
+      background: #ffffff;
+      box-shadow: 0 20px 50px rgba(12, 31, 68, 0.16);
+      border: 2px solid #0c1f44;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .marksheet-watermark {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 0.055;
+      pointer-events: none;
+      width: 340px;
+      height: 340px;
+      object-fit: contain;
+      z-index: 0;
+    }
+
+    .marksheet-table th,
+    .marksheet-table td {
+      border: 1.5px solid #1e293b;
+      padding: 6px 8px;
+      font-size: 13px;
+    }
+
+    .marksheet-table th {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    /* A4 Print Media Rules - Prints ONLY the Marksheet cleanly */
+    @media print {
+      body * {
+        visibility: hidden !important;
+      }
+      #marksheet-printable-area,
+      #marksheet-printable-area * {
+        visibility: visible !important;
+      }
+      #marksheet-printable-area {
+        position: fixed !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 12px !important;
+        box-shadow: none !important;
+        border: 2px solid #000 !important;
+        background: #fff !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      @page {
+        size: A4 portrait;
+        margin: 8mm;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Top Announcement & Developer Ribbon -->
+  <div class="bg-royal-950 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-royal-800 no-print">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-gold-500 text-royal-950 uppercase tracking-wider">
+          Session 2026 - 27
+        </span>
+        <span class="truncate">Shri Swaroop School Result Portal &bull; Class 10th H.M</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="text-gold-400 font-semibold">
+          <i class="fa-solid fa-school mr-1"></i> By Swaroop School, Bagar
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 shadow-sm border-b border-slate-200 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+      <!-- School Brand & Logo -->
+      <a href="#top" class="flex items-center gap-3.5 group">
+        <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-royal-900 p-1 shadow-md border-2 border-gold-500 flex items-center justify-center overflow-hidden shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <img
+            src="https://drive.google.com/thumbnail?id=1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK&sz=w400"
+            data-fallback="https://lh3.googleusercontent.com/d/1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK"
+            onerror="handleLogoError(this)"
+            alt="Shri Swaroop Public Sr. Sec. School Bagar Logo"
+            class="w-full h-full object-contain rounded-xl bg-white"
+          />
+        </div>
+        <div>
+          <h1 class="font-serif text-lg sm:text-2xl font-extrabold text-royal-900 tracking-tight leading-tight">
+            SHRI SWAROOP PUBLIC SR SEC SCHOOL, BAGAR
+          </h1>
+          <p class="text-xs sm:text-sm font-semibold text-amber-700 flex flex-wrap items-center gap-x-2">
+            <span><i class="fa-solid fa-location-dot mr-1"></i>Pilani - Jaipur Highway, Bagar, Jhunjhunu, Rajasthan - 333023</span>
+          </p>
+        </div>
+      </a>
+
+      <!-- Quick Action Buttons -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a
+          href="https://script.google.com/macros/s/AKfycbybctML6y7tHzneFJeFzSMngQ2ROuxA_lyTsAXqxVdTmeflIhCYKcsOzrkgo8WOVcS1/exec"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center px-4 py-2.5 rounded-xl text-sm font-bold bg-royal-900 text-white hover:bg-royal-800 shadow-sm transition"
+        >
+          <i class="fa-solid fa-arrow-up-right-from-square mr-2 text-gold-400"></i> Live Portal Link
+        </a>
+        <button onclick="openSourceModal()" class="inline-flex items-center px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-amber-50 text-amber-900 border border-amber-300 hover:bg-amber-100 transition" title="Copy Full HTML Code">
+          <i class="fa-solid fa-copy sm:mr-1.5"></i> <span class="hidden sm:inline">Get Code</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO & COMPLETE SCHOOL PROFILE SECTION (Visible immediately on load) -->
+  <section id="school-profile" class="relative bg-gradient-to-br from-royal-950 via-royal-900 to-royal-800 text-white py-10 sm:py-14 px-4 sm:px-6 lg:px-8 overflow-hidden no-print">
+    <!-- Decorative Background Pattern -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#facc15 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Left Column: School Institutional Profile -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-gold-400 text-xs sm:text-sm font-semibold">
+            <i class="fa-solid fa-award"></i>
+            <span>School Code: 151JJN-99-2000 &bull; Contact: +91 9571865708</span>
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-black leading-tight text-white">
+            Shri Swaroop School <span class="text-gold-400">Result Portal</span>
+          </h2>
+
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl">
+            Official examination &amp; progress card portal of <strong class="text-white">SHRI SWAROOP PUBLIC SR SEC SCHOOL, BAGAR</strong> (Pilani - Jaipur Highway, Bagar, Jhunjhunu, Rajasthan - 333023) for Class <strong class="text-gold-400">10th H.M</strong>, Academic Session <strong class="text-gold-400">2026 - 27</strong>.
+          </p>
+
+          <!-- Key School Profile Badges -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3.5">
+              <div class="text-xs text-slate-300 uppercase tracking-wider">School Code</div>
+              <div class="text-sm sm:text-base font-bold text-gold-400 mt-0.5">151JJN-99-2000</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3.5">
+              <div class="text-xs text-slate-300 uppercase tracking-wider">Contact</div>
+              <div class="text-sm sm:text-base font-bold text-white mt-0.5">+91 9571865708</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3.5">
+              <div class="text-xs text-slate-300 uppercase tracking-wider">Class</div>
+              <div class="text-sm sm:text-base font-bold text-emerald-300 mt-0.5">10th H.M</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3.5">
+              <div class="text-xs text-slate-300 uppercase tracking-wider">Session</div>
+              <div class="text-sm sm:text-base font-bold text-gold-400 mt-0.5">2026 - 27</div>
+            </div>
+          </div>
+
+          <!-- Instant Search Bar inside Hero (No student names list shown on load) -->
+          <div class="bg-white p-2.5 rounded-2xl shadow-xl max-w-2xl mt-4">
+            <div class="flex flex-col sm:flex-row gap-2">
+              <div class="relative flex-1">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                <input
+                  type="text"
+                  id="searchInput"
+                  onkeydown="if(event.key==='Enter') jumpToFirstMatch()"
+                  placeholder="Enter Roll No. (e.g. 1001) or Student Name..."
+                  class="w-full pl-10 pr-4 py-3 rounded-xl text-slate-900 text-sm font-medium bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-royal-700"
+                />
+              </div>
+              <button
+                onclick="jumpToFirstMatch()"
+                class="px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-royal-950 font-extrabold text-sm transition shadow-md shrink-0 cursor-pointer"
+              >
+                View Marksheet <i class="fa-solid fa-arrow-right ml-1"></i>
+              </button>
+            </div>
+            <div id="searchFeedback" class="hidden mt-2 px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 text-xs font-semibold"></div>
+          </div>
+        </div>
+
+        <!-- Right Column: School Emblem & Connected Live Portal Link Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-900 rounded-3xl p-6 shadow-2xl border-2 border-gold-500/80 relative space-y-5">
+            <div class="flex items-center gap-4 pb-4 border-b border-slate-200">
+              <div class="w-20 h-20 rounded-2xl bg-slate-50 border-2 border-royal-900 p-1.5 flex items-center justify-center shrink-0 shadow-inner">
+                <img
+                  src="https://drive.google.com/thumbnail?id=1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK&sz=w400"
+                  data-fallback="https://lh3.googleusercontent.com/d/1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK"
+                  onerror="handleLogoError(this)"
+                  alt="School Crest"
+                  class="w-full h-full object-contain rounded-xl"
+                />
+              </div>
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-royal-900 text-gold-400 uppercase mb-1">
+                  Session 2026 - 27 &bull; Class 10th H.M
+                </span>
+                <h3 class="font-serif font-extrabold text-lg text-royal-900 leading-snug">
+                  SHRI SWAROOP SCHOOL RESULT PORTAL
+                </h3>
+                <p class="text-xs text-slate-600 mt-0.5">
+                  Pilani - Jaipur Highway, Bagar, Jhunjhunu, Rajasthan - 333023
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-royal-900">
+                <i class="fa-solid fa-link text-amber-600 mr-1.5"></i> Official Google Apps Script Portal
+              </div>
+              <div class="text-xs font-mono bg-white border border-slate-200 rounded-xl p-2.5 text-slate-700 break-all select-all">
+                https://script.google.com/macros/s/AKfycbybctML6y7tHzneFJeFzSMngQ2ROuxA_lyTsAXqxVdTmeflIhCYKcsOzrkgo8WOVcS1/exec
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <a
+                  href="https://script.google.com/macros/s/AKfycbybctML6y7tHzneFJeFzSMngQ2ROuxA_lyTsAXqxVdTmeflIhCYKcsOzrkgo8WOVcS1/exec"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 text-center px-4 py-2.5 rounded-xl bg-royal-900 hover:bg-royal-800 text-white text-xs sm:text-sm font-bold transition shadow-sm"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square mr-1.5 text-gold-400"></i> Open Live Portal
+                </a>
+                <button
+                  type="button"
+                  onclick="toggleLivePortalPreview()"
+                  class="px-4 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold transition cursor-pointer"
+                >
+                  <i class="fa-solid fa-display mr-1"></i> Preview Frame
+                </button>
+              </div>
+            </div>
+
+            <!-- Credit Pill -->
+            <div class="pt-3 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+              <span>Academic Session 2026 - 27</span>
+              <span class="font-bold text-royal-900">By Swaroop School, Bagar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN WORKSPACE: LIVE PORTAL EMBED PREVIEW + OFFICIAL FULL PROGRESS CARD -->
+  <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 flex-1 space-y-10">
+
+    <!-- Optional Live Google Apps Script Embedded Frame -->
+    <section id="livePortalEmbedSection" class="hidden bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden no-print">
+      <div class="px-5 py-3.5 bg-royal-900 text-white flex flex-wrap items-center justify-between gap-2">
+        <div class="text-sm font-bold flex items-center gap-2">
+          <i class="fa-solid fa-globe text-gold-400"></i>
+          <span>Live Portal Preview: Shri Swaroop School Result Portal (2026 - 27)</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a
+            href="https://script.google.com/macros/s/AKfycbybctML6y7tHzneFJeFzSMngQ2ROuxA_lyTsAXqxVdTmeflIhCYKcsOzrkgo8WOVcS1/exec"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded-lg bg-gold-500 text-royal-950 text-xs font-extrabold hover:bg-gold-400 transition"
+          >
+            Open Full Tab
+          </a>
+          <button onclick="toggleLivePortalPreview(false)" class="px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-bold cursor-pointer">
+            Hide
+          </button>
+        </div>
+      </div>
+      <iframe
+        id="livePortalIframe"
+        src="about:blank"
+        data-src="https://script.google.com/macros/s/AKfycbybctML6y7tHzneFJeFzSMngQ2ROuxA_lyTsAXqxVdTmeflIhCYKcsOzrkgo8WOVcS1/exec"
+        class="w-full h-[640px] border-0 bg-slate-50"
+        title="Shri Swaroop School Result Portal Live Frame"
+      ></iframe>
+    </section>
+
+    <!-- OFFICIAL PROGRESS CARD VIEWER (HIDDEN UNTIL SEARCHED) -->
+    <section id="marksheet-viewer" class="hidden space-y-4">
+      <!-- Action Toolbar Above Marksheet -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-200 no-print">
+        <div class="flex items-center gap-2">
+          <button onclick="navigateStudent(-1)" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold transition cursor-pointer">
+            <i class="fa-solid fa-chevron-left mr-1"></i> Previous Roll
+          </button>
+          <button onclick="navigateStudent(1)" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold transition cursor-pointer">
+            Next Roll <i class="fa-solid fa-chevron-right ml-1"></i>
+          </button>
+        </div>
+
+        <div class="text-center">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Progress Card:</span>
+          <span id="currentStudentBanner" class="ml-1 text-sm font-extrabold text-royal-900">1001 - ABHA</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md transition flex items-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-print"></i> Print / Save PDF
+          </button>
+          <button onclick="hideMarksheetSection()" class="px-3.5 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-sm font-bold transition cursor-pointer">
+            Close
+          </button>
+        </div>
+      </div>
+
+      <!-- A4 PRINTABLE PROGRESS CARD CONTAINER -->
+      <div id="marksheet-printable-area" class="marksheet-sheet max-w-4xl mx-auto rounded-xl p-5 sm:p-8 text-slate-900">
+        <!-- Subtle Center Watermark Logo -->
+        <img
+          src="https://drive.google.com/thumbnail?id=1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK&sz=w400"
+          data-fallback="https://lh3.googleusercontent.com/d/1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK"
+          onerror="handleLogoError(this)"
+          alt=""
+          class="marksheet-watermark"
+        />
+
+        <div class="relative z-10">
+          <!-- Marksheet School Header -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b-2 border-royal-900 pb-4">
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl border-2 border-royal-900 p-1 bg-white flex items-center justify-center shrink-0">
+              <img
+                src="https://drive.google.com/thumbnail?id=1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK&sz=w400"
+                data-fallback="https://lh3.googleusercontent.com/d/1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK"
+                onerror="handleLogoError(this)"
+                alt="School Logo"
+                class="w-full h-full object-contain"
+              />
+            </div>
+
+            <div class="text-center flex-1">
+              <h2 class="font-serif text-xl sm:text-2xl md:text-3xl font-black text-royal-900 tracking-wide uppercase">
+                SH SWAROOP PUBLIC SR SEC SCHOOL BAGAR
+              </h2>
+              <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1">
+                PILANI, JAIPUR HIGHWAY, BAGAR, JHUNJHUNU, RAJASTHAN, 333023, India
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-royal-800 mt-1">
+                <span>School Code: 151JJN-99-2000</span>
+                <span>&bull;</span>
+                <span>Phone: 9571865708</span>
+              </div>
+              <div class="mt-2.5 inline-block px-5 py-1 rounded-md bg-royal-900 text-gold-400 font-extrabold text-sm tracking-widest uppercase">
+                PROGRESS CARD - 2026 - 2027
+              </div>
+            </div>
+
+            <div class="hidden sm:flex flex-col items-center justify-center w-24 text-center">
+              <div class="px-2 py-1 border border-slate-400 rounded text-[11px] font-bold text-slate-700">
+                Session<br>2026 - 27
+              </div>
+            </div>
+          </div>
+
+          <!-- STUDENT'S PROFILE SECTION -->
+          <div class="mt-4">
+            <div class="bg-royal-900 text-white text-xs font-extrabold uppercase tracking-wider px-3 py-1.5 rounded-t-md">
+              STUDENT'S PROFILE
+            </div>
+            <div class="border-2 border-t-0 border-royal-900 rounded-b-md p-3 sm:p-4 bg-slate-50/70">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-6 text-xs sm:text-sm">
+                <div class="flex">
+                  <span class="w-32 font-bold text-slate-700">Name</span>
+                  <span class="font-extrabold text-royal-950 uppercase" id="ms-name">: ABHA</span>
+                </div>
+                <div class="flex">
+                  <span class="w-32 font-bold text-slate-700">Father's Name</span>
+                  <span class="font-bold text-slate-900 uppercase" id="ms-father">: SANDEEP</span>
+                </div>
+                <div class="flex">
+                  <span class="w-32 font-bold text-slate-700">Admission No.</span>
+                  <span class="font-bold text-slate-900" id="ms-adm">: 5244</span>
+                </div>
+                <div class="flex">
+                  <span class="w-32 font-bold text-slate-700">Roll No.</span>
+                  <span class="font-extrabold text-royal-900" id="ms-roll">: 1001</span>
+                </div>
+                <div class="flex">
+                  <span class="w-32 font-bold text-slate-700">Date of Birth</span>
+                  <span class="font-bold text-slate-900" id="ms-dob">: 21-07-2011</span>
+                </div>
+                <div class="flex">
+                  <span class="w-32 font-bold text-slate-700">Class &amp; Sec.</span>
+                  <span class="font-bold text-slate-900" id="ms-class">: 10th H.M</span>
+                </div>
+                <div class="flex sm:col-span-2">
+                  <span class="w-32 font-bold text-slate-700 shrink-0">Address</span>
+                  <span class="font-bold text-slate-900 uppercase" id="ms-address">: Ajeetpura</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACADEMIC PERFORMANCE - SCHOLASTIC AREA TABLE -->
+          <div class="mt-4">
+            <div class="bg-royal-900 text-white text-xs font-extrabold uppercase tracking-wider px-3 py-1.5 rounded-t-md">
+              Academic Performance - Scholastic Area
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse marksheet-table text-center">
+                <thead>
+                  <tr>
+                    <th rowspan="2" class="text-left w-44">SUBJECT</th>
+                    <th colspan="2">1st TERM<br><span class="text-[11px] font-semibold">1ST TERM TEST</span></th>
+                    <th colspan="2">2nd TERM<br><span class="text-[11px] font-semibold">2ND TERM TEST</span></th>
+                    <th colspan="2">3rd TERM<br><span class="text-[11px] font-semibold">HALF YEARLY</span></th>
+                    <th rowspan="2">Total<br>Marks</th>
+                    <th rowspan="2">Obtained<br>Marks</th>
+                    <th rowspan="2">Grade</th>
+                  </tr>
+                  <tr>
+                    <th class="w-12">MM</th>
+                    <th class="w-12">Ob.</th>
+                    <th class="w-12">MM</th>
+                    <th class="w-12">Ob.</th>
+                    <th class="w-14">MM</th>
+                    <th class="w-14">Ob.</th>
+                  </tr>
+                </thead>
+                <tbody id="ms-subjects-body">
+                  <!-- Populated dynamically via JS -->
+                </tbody>
+                <tfoot>
+                  <tr class="bg-amber-50 font-extrabold text-royal-950">
+                    <td class="text-left uppercase">Grand Total</td>
+                    <td>80</td>
+                    <td id="ms-t1-total">73</td>
+                    <td>80</td>
+                    <td id="ms-t2-total">75</td>
+                    <td>560</td>
+                    <td id="ms-hy-total">510</td>
+                    <td>720</td>
+                    <td id="ms-grand-obtained" class="text-base text-royal-900">658</td>
+                    <td id="ms-overall-grade">A+</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+
+          <!-- OVERALL RESULT SUMMARY BAR -->
+          <div class="mt-3 grid grid-cols-2 sm:grid-cols-5 border-2 border-royal-900 rounded-md overflow-hidden text-center bg-slate-50">
+            <div class="p-2 border-b sm:border-b-0 border-r border-slate-300">
+              <div class="text-[11px] font-bold text-slate-500 uppercase">Over All Marks</div>
+              <div class="text-sm sm:text-base font-black text-royal-900" id="ms-summary-marks">658 / 720</div>
+            </div>
+            <div class="p-2 border-b sm:border-b-0 sm:border-r border-slate-300">
+              <div class="text-[11px] font-bold text-slate-500 uppercase">Percentage</div>
+              <div class="text-sm sm:text-base font-black text-royal-900" id="ms-summary-percent">91.39%</div>
+            </div>
+            <div class="p-2 border-r border-slate-300">
+              <div class="text-[11px] font-bold text-slate-500 uppercase">Result</div>
+              <div class="text-sm sm:text-base font-black text-emerald-700 uppercase" id="ms-summary-result">PASS</div>
+            </div>
+            <div class="p-2 border-r border-slate-300">
+              <div class="text-[11px] font-bold text-slate-500 uppercase">Grade</div>
+              <div class="text-sm sm:text-base font-black text-royal-900" id="ms-summary-grade">A+</div>
+            </div>
+            <div class="p-2 col-span-2 sm:col-span-1 bg-amber-50">
+              <div class="text-[11px] font-bold text-amber-800 uppercase">Performance</div>
+              <div class="text-sm sm:text-base font-black text-amber-900" id="ms-summary-perf">Excellent</div>
+            </div>
+          </div>
+
+          <!-- DISCIPLINE & CO-SCHOLASTIC AREAS (Matching PDF Layout) -->
+          <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- Discipline Table -->
+            <table class="w-full border-collapse marksheet-table text-center">
+              <thead>
+                <tr>
+                  <th class="text-left">Discipline Elements</th>
+                  <th>1st TERM</th>
+                  <th>2nd TERM</th>
+                  <th>3rd TERM</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="text-left font-semibold">DISCIPLINE &amp; HYGIENE</td>
+                  <td class="font-bold text-emerald-700">A+</td>
+                  <td class="font-bold text-emerald-700">A+</td>
+                  <td class="font-bold text-emerald-700">A+</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <!-- Co-Scholastic Table -->
+            <table class="w-full border-collapse marksheet-table text-center">
+              <thead>
+                <tr>
+                  <th class="text-left">Co-Scholastic Areas</th>
+                  <th>1st TERM</th>
+                  <th>2nd TERM</th>
+                  <th>3rd TERM</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="text-left font-semibold">DISCIPLINE &amp; HYGIENE</td>
+                  <td class="font-bold text-emerald-700">A+</td>
+                  <td class="font-bold text-emerald-700">A+</td>
+                  <td class="font-bold text-emerald-700">A+</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- SUBJECT GRADE RANGE SCALE -->
+          <div class="mt-3">
+            <table class="w-full border-collapse marksheet-table text-center text-xs">
+              <thead>
+                <tr>
+                  <th colspan="7" class="bg-slate-100 text-royal-900 uppercase tracking-wider py-1">Subject Grade Range</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="font-bold">
+                  <td class="bg-slate-50 text-left">Marks Scale</td>
+                  <td>10 &gt; 09</td>
+                  <td>08 &gt; 07</td>
+                  <td>06 &gt; 05</td>
+                  <td>04 &gt; 03</td>
+                  <td>02 &gt; 01</td>
+                  <td>01</td>
+                </tr>
+                <tr class="font-extrabold text-royal-900">
+                  <td class="bg-slate-50 text-left">Grade</td>
+                  <td>A+</td>
+                  <td>A</td>
+                  <td>B+</td>
+                  <td>B</td>
+                  <td>C</td>
+                  <td>D</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- SIGNATURES & ATTENDANCE FOOTER -->
+          <div class="mt-8 pt-4 border-t border-slate-300 grid grid-cols-2 sm:grid-cols-4 gap-4 items-end text-xs font-bold text-slate-800">
+            <div>
+              <div class="text-slate-500 font-semibold">Session</div>
+              <div class="mt-1 border-b border-slate-400 pb-0.5 w-28">2026 - 27</div>
+            </div>
+            <div>
+              <div class="text-slate-500 font-semibold">Class</div>
+              <div class="mt-1 border-b border-slate-400 pb-0.5 w-28">10th H.M</div>
+            </div>
+            <div class="text-center">
+              <div class="h-8"></div>
+              <div class="border-t border-slate-800 pt-1">Class Teacher Sign.</div>
+            </div>
+            <div class="text-center">
+              <div class="h-8 font-serif italic text-[11px] text-royal-900">By Swaroop School, Bagar</div>
+              <div class="border-t border-slate-800 pt-1">Principal Sign.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PROFESSIONAL FOOTER WITH BY SWAROOP SCHOOL, BAGAR CREDIT -->
+  <footer class="bg-royal-950 text-slate-300 border-t border-royal-800 mt-12 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3.5">
+          <img
+            src="https://drive.google.com/thumbnail?id=1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK&sz=w400"
+            data-fallback="https://lh3.googleusercontent.com/d/1wrhYtZ5oj037KJyIJMBx7NKC1a8fKXwK"
+            onerror="handleLogoError(this)"
+            alt="School Logo"
+            class="w-12 h-12 rounded-xl bg-white p-1 object-contain border border-gold-500"
+          />
+          <div>
+            <h4 class="font-serif font-bold text-white text-base">
+              SHRI SWAROOP SCHOOL RESULT PORTAL
+            </h4>
+            <p class="text-xs text-slate-400">
+              Pilani - Jaipur Highway, Bagar, Jhunjhunu, Rajasthan - 333023 | Code: 151JJN-99-2000 | Ph: +91 9571865708
+            </p>
+          </div>
+        </div>
+
+        <!-- Prominent Attribution -->
+        <div class="bg-royal-900/90 border border-gold-500/40 rounded-2xl px-5 py-3 text-center md:text-right shadow-lg">
+          <div class="text-[11px] uppercase tracking-widest text-slate-400">Session 2026 - 27 &bull; Class 10th H.M</div>
+          <div class="text-base sm:text-lg font-extrabold text-gold-400 tracking-wide">
+            <i class="fa-solid fa-school mr-1.5"></i> By Swaroop School, Bagar
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SOURCE CODE COPY MODAL -->
+  <div id="sourceModal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[85vh]">
+      <div class="px-5 py-4 bg-royal-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-code text-gold-400"></i>
+          <h3 class="font-bold text-base">Complete Single-File HTML Code (By Swaroop School, Bagar)</h3>
+        </div>
+        <button onclick="closeSourceModal()" class="text-slate-300 hover:text-white text-lg px-2 cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="p-4 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+        <p class="text-xs text-slate-600">
+          Copy this complete code into an <code class="bg-slate-200 px-1.5 py-0.5 rounded font-mono">index.html</code> file to run standalone.
+        </p>
+        <button onclick="copyFullHtmlCode()" id="copyCodeBtn" class="px-4 py-2 rounded-xl bg-royal-900 hover:bg-royal-800 text-white text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+          <i class="fa-solid fa-copy"></i> Copy All Code
+        </button>
+      </div>
+      <div class="p-4 overflow-auto flex-1 bg-slate-900">
+        <textarea id="sourceCodeTextarea" readonly class="w-full h-72 bg-slate-900 text-emerald-300 font-mono text-xs focus:outline-none resize-none"></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT APPLICATION LOGIC & COMPLETE PDF STUDENT DATA -->
+  <script>
+    /**
+     * Logo Fallback Handler:
+     * Tries secondary Google Drive CDN URL first, then renders a clean SVG School Crest if offline.
+     */
+    function handleLogoError(img) {
+      const fallbackUrl = img.getAttribute('data-fallback');
+      if (fallbackUrl && img.src !== fallbackUrl) {
+        img.src = fallbackUrl;
+        return;
+      }
+      // Clean Inline SVG School Emblem Fallback
+      const svgCrest = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="56" fill="#0c1f44" stroke="#eab308" stroke-width="5"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <text x="60" y="54" text-anchor="middle" fill="#facc15" font-family="Georgia, serif" font-weight="bold" font-size="22">SSPS</text>
+          <text x="60" y="74" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold" font-size="11">BAGAR</text>
+          <text x="60" y="90" text-anchor="middle" fill="#fde047" font-family="Arial, sans-serif" font-size="7.5">ESTD. 2000</text>
+        </svg>
+      `);
+      img.onerror = null;
+      img.src = svgCrest;
+    }
+
+    /**
+     * Complete Verified Dataset of All 14 Students from Marksheets-10th-hm-11-12-2026-17-55.pdf
+     * Subjects order: HINDI, SCIENCE, DISCIPLINE & HYGIENE, DRAWING & CREATIVITY, MATH, ENGLISH, SST, SANSKRIT
+     */
+    const studentsData = [
+      {
+        rollNo: 1001,
+        name: "ABHA",
+        fatherName: "SANDEEP",
+        admNo: "5244",
+        dob: "21-07-2011",
+        classSec: "10th H.M",
+        address: "Ajeetpura",
+        subjects: [
+          { name: "HINDI", t1: 9, t2: 10, hy: 62 },
+          { name: "SCIENCE", t1: 10, t2: 10, hy: 64 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 8, t2: 7, hy: 60 },
+          { name: "ENGLISH", t1: 6, t2: 8, hy: 63 },
+          { name: "SST", t1: 10, t2: 10, hy: 60 },
+          { name: "SANSKRIT", t1: 10, t2: 10, hy: 61 }
+        ],
+        t1Total: 73,
+        t2Total: 75,
+        hyTotal: 510,
+        obtainedTotal: 658,
+        maxTotal: 720,
+        percentage: "91.39%",
+        result: "Pass",
+        performance: "Excellent"
+      },
+      {
+        rollNo: 1002,
+        name: "ANSHIKA",
+        fatherName: "DHARMVEER SINGH",
+        admNo: "4703",
+        dob: "15-05-2012",
+        classSec: "10th H.M",
+        address: "BAKHTAWA PURA",
+        subjects: [
+          { name: "HINDI", t1: 10, t2: 10, hy: 61 },
+          { name: "SCIENCE", t1: 10, t2: 9, hy: 60 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 8, t2: 9, hy: 59 },
+          { name: "ENGLISH", t1: 9, t2: 9, hy: 66 },
+          { name: "SST", t1: 10, t2: 10, hy: 58 },
+          { name: "SANSKRIT", t1: 10, t2: 10, hy: 65 }
+        ],
+        t1Total: 77,
+        t2Total: 77,
+        hyTotal: 509,
+        obtainedTotal: 663,
+        maxTotal: 720,
+        percentage: "92.08%",
+        result: "Pass",
+        performance: "Excellent"
+      },
+      {
+        rollNo: 1003,
+        name: "Arif Khan",
+        fatherName: "Salim Khan",
+        admNo: "5492",
+        dob: "08-08-2011",
+        classSec: "10th H.M",
+        address: "DHEERA WALI DHANI",
+        subjects: [
+          { name: "HINDI", t1: 7, t2: 8, hy: 43 },
+          { name: "SCIENCE", t1: 7, t2: 5, hy: 52 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 5, t2: 5, hy: 44 },
+          { name: "ENGLISH", t1: 2, t2: 5, hy: 43 },
+          { name: "SST", t1: 7, t2: 6, hy: 53 },
+          { name: "SANSKRIT", t1: 6, t2: 7, hy: 58 }
+        ],
+        t1Total: 54,
+        t2Total: 56,
+        hyTotal: 433,
+        obtainedTotal: 543,
+        maxTotal: 720,
+        percentage: "75.42%",
+        result: "Pass",
+        performance: "Very Good"
+      },
+      {
+        rollNo: 1004,
+        name: "Arvind",
+        fatherName: "Natthu Singh",
+        admNo: "-",
+        dob: "23-04-2011",
+        classSec: "10th H.M",
+        address: "Budana",
+        subjects: [
+          { name: "HINDI", t1: 5, t2: 3, hy: 39 },
+          { name: "SCIENCE", t1: 4, t2: 4, hy: 40 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 4, t2: 4, hy: 40 },
+          { name: "ENGLISH", t1: 2, t2: 3, hy: 43 },
+          { name: "SST", t1: 5, t2: 4, hy: 35 },
+          { name: "SANSKRIT", t1: 4, t2: 4, hy: 51 }
+        ],
+        t1Total: 44,
+        t2Total: 42,
+        hyTotal: 388,
+        obtainedTotal: 474,
+        maxTotal: 720,
+        percentage: "65.83%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1005,
+        name: "Hemant Singh Shekhawat",
+        fatherName: "Ram Singh",
+        admNo: "-",
+        dob: "05-12-2012",
+        classSec: "10th H.M",
+        address: "Ektawarpura",
+        subjects: [
+          { name: "HINDI", t1: 8, t2: 8, hy: 68 },
+          { name: "SCIENCE", t1: 9, t2: 10, hy: 67 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 8, t2: 9, hy: 60 },
+          { name: "ENGLISH", t1: 5, t2: 6, hy: 62 },
+          { name: "SST", t1: 10, t2: 9, hy: 64 },
+          { name: "SANSKRIT", t1: 10, t2: 7, hy: 61 }
+        ],
+        t1Total: 70,
+        t2Total: 69,
+        hyTotal: 522,
+        obtainedTotal: 661,
+        maxTotal: 720,
+        percentage: "91.81%",
+        result: "Pass",
+        performance: "Excellent"
+      },
+      {
+        rollNo: 1006,
+        name: "KAVITA KANWAR",
+        fatherName: "BHAWANI SINGH SHEKHAWAT",
+        admNo: "5495",
+        dob: "08-09-2012",
+        classSec: "10th H.M",
+        address: "JAIPAHARI",
+        subjects: [
+          { name: "HINDI", t1: 6, t2: 4, hy: 46 },
+          { name: "SCIENCE", t1: 5, t2: 4, hy: 37 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 4, t2: 5, hy: 40 },
+          { name: "ENGLISH", t1: 2, t2: 4, hy: 40 },
+          { name: "SST", t1: 5, t2: 4, hy: 35 },
+          { name: "SANSKRIT", t1: 4, t2: 4, hy: 54 }
+        ],
+        t1Total: 46,
+        t2Total: 45,
+        hyTotal: 392,
+        obtainedTotal: 483,
+        maxTotal: 720,
+        percentage: "67.08%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1007,
+        name: "KRISHAN",
+        fatherName: "RAMSWARUP",
+        admNo: "5373",
+        dob: "14-12-2011",
+        classSec: "10th H.M",
+        address: "KHUDANA",
+        subjects: [
+          { name: "HINDI", t1: 10, t2: 6, hy: 60 },
+          { name: "SCIENCE", t1: 6, t2: 8, hy: 60 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 7, t2: 7, hy: 58 },
+          { name: "ENGLISH", t1: 5, t2: 4, hy: 42 },
+          { name: "SST", t1: 7, t2: 7, hy: 59 },
+          { name: "SANSKRIT", t1: 7, t2: 5, hy: 52 }
+        ],
+        t1Total: 62,
+        t2Total: 57,
+        hyTotal: 471,
+        obtainedTotal: 590,
+        maxTotal: 720,
+        percentage: "81.94%",
+        result: "Pass",
+        performance: "Very Good"
+      },
+      {
+        rollNo: 1008,
+        name: "Mohammad Ashif",
+        fatherName: "Ramjan",
+        admNo: "5420",
+        dob: "11-12-2010",
+        classSec: "10th H.M",
+        address: "Dhira wali dhani alipur",
+        subjects: [
+          { name: "HINDI", t1: 7, t2: 3, hy: 58 },
+          { name: "SCIENCE", t1: 4, t2: 6, hy: 47 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 6, t2: 5, hy: 45 },
+          { name: "ENGLISH", t1: 2, t2: 4, hy: 52 },
+          { name: "SST", t1: 6, t2: 5, hy: 35 },
+          { name: "SANSKRIT", t1: 7, t2: 5, hy: 52 }
+        ],
+        t1Total: 52,
+        t2Total: 48,
+        hyTotal: 429,
+        obtainedTotal: 529,
+        maxTotal: 720,
+        percentage: "73.47%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1009,
+        name: "ORMATA BAGORIA",
+        fatherName: "RAKESH KUMAR",
+        admNo: "5381",
+        dob: "25-09-2011",
+        classSec: "10th H.M",
+        address: "WARD NO 08 PAHARI MOHALLA BAGAR",
+        subjects: [
+          { name: "HINDI", t1: 8, t2: 4, hy: 60 },
+          { name: "SCIENCE", t1: 5, t2: 6, hy: 45 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 5, t2: 6, hy: 40 },
+          { name: "ENGLISH", t1: 2, t2: 4, hy: 35 },
+          { name: "SST", t1: 7, t2: 4, hy: 35 },
+          { name: "SANSKRIT", t1: 6, t2: 6, hy: 51 }
+        ],
+        t1Total: 53,
+        t2Total: 50,
+        hyTotal: 406,
+        obtainedTotal: 509,
+        maxTotal: 720,
+        percentage: "70.69%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1010,
+        name: "PANKAJ SINGH",
+        fatherName: "VIJAY SINGH",
+        admNo: "5494",
+        dob: "04-08-2011",
+        classSec: "10th H.M",
+        address: "JAIPAHARI",
+        subjects: [
+          { name: "HINDI", t1: 4, t2: 3, hy: 52 },
+          { name: "SCIENCE", t1: 4, t2: 4, hy: 38 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 8, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 4, t2: 5, hy: 40 },
+          { name: "ENGLISH", t1: 2, t2: 4, hy: 34 },
+          { name: "SST", t1: 5, t2: 4, hy: 35 },
+          { name: "SANSKRIT", t1: 4, t2: 4, hy: 55 }
+        ],
+        t1Total: 43,
+        t2Total: 42,
+        hyTotal: 394,
+        obtainedTotal: 479,
+        maxTotal: 720,
+        percentage: "66.53%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1011,
+        name: "PARUL",
+        fatherName: "VIJAY KUMAR SAINI",
+        admNo: "4667",
+        dob: "02-02-2013",
+        classSec: "10th H.M",
+        address: "ASHOK NAGAR",
+        subjects: [
+          { name: "HINDI", t1: 5, t2: 2, hy: 39 },
+          { name: "SCIENCE", t1: 4, t2: 4, hy: 37 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 9, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 4, t2: 4, hy: 35 },
+          { name: "ENGLISH", t1: 2, t2: 3, hy: 35 },
+          { name: "SST", t1: 5, t2: 4, hy: 35 },
+          { name: "SANSKRIT", t1: 4, t2: 4, hy: 52 }
+        ],
+        t1Total: 44,
+        t2Total: 40,
+        hyTotal: 373,
+        obtainedTotal: 457,
+        maxTotal: 720,
+        percentage: "63.47%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1012,
+        name: "PRINCE",
+        fatherName: "PARMOD SHARMA",
+        admNo: "4724",
+        dob: "30-08-2011",
+        classSec: "10th H.M",
+        address: "BAGAR",
+        subjects: [
+          { name: "HINDI", t1: 7, t2: 2, hy: 58 },
+          { name: "SCIENCE", t1: 4, t2: 4, hy: 42 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 5, t2: 5, hy: 40 },
+          { name: "ENGLISH", t1: 4, t2: 4, hy: 40 },
+          { name: "SST", t1: 8, t2: 5, hy: 38 },
+          { name: "SANSKRIT", t1: 5, t2: 5, hy: 55 }
+        ],
+        t1Total: 53,
+        t2Total: 45,
+        hyTotal: 413,
+        obtainedTotal: 511,
+        maxTotal: 720,
+        percentage: "70.97%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1013,
+        name: "Vanshika",
+        fatherName: "-",
+        admNo: "-",
+        dob: "-",
+        classSec: "10th H.M",
+        address: "-",
+        subjects: [
+          { name: "HINDI", t1: 7, t2: 2, hy: 39 },
+          { name: "SCIENCE", t1: 4, t2: 4, hy: 40 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 9, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 4, t2: 5, hy: 40 },
+          { name: "ENGLISH", t1: 2, t2: 4, hy: 42 },
+          { name: "SST", t1: 5, t2: 4, hy: 35 },
+          { name: "SANSKRIT", t1: 4, t2: 4, hy: 57 }
+        ],
+        t1Total: 46,
+        t2Total: 42,
+        hyTotal: 393,
+        obtainedTotal: 481,
+        maxTotal: 720,
+        percentage: "66.81%",
+        result: "Pass",
+        performance: "Good"
+      },
+      {
+        rollNo: 1014,
+        name: "Vishal",
+        fatherName: "Vinod kumar",
+        admNo: "5382",
+        dob: "25-02-2011",
+        classSec: "10th H.M",
+        address: "WARD NO 04 ASHOK NAGAR BAGAR",
+        subjects: [
+          { name: "HINDI", t1: 10, t2: 4, hy: 65 },
+          { name: "SCIENCE", t1: 7, t2: 6, hy: 63 },
+          { name: "DISCIPLINE & HYGIENE", t1: 10, t2: 10, hy: 70 },
+          { name: "DRAWING & CREATIVITY", t1: 10, t2: 10, hy: 70 },
+          { name: "MATH", t1: 7, t2: 6, hy: 59 },
+          { name: "ENGLISH", t1: 3, t2: 5, hy: 43 },
+          { name: "SST", t1: 10, t2: 5, hy: 60 },
+          { name: "SANSKRIT", t1: 10, t2: 6, hy: 56 }
+        ],
+        t1Total: 67,
+        t2Total: 52,
+        hyTotal: 486,
+        obtainedTotal: 605,
+        maxTotal: 720,
+        percentage: "84.03%",
+        result: "Pass",
+        performance: "Very Good"
+      }
+    ];
+
+    let selectedRollNo = 1001;
+
+    // Calculate Grade based on 90-mark subject total (10-point scale equivalent)
+    function computeGrade(obtained, max = 90) {
+      const scaled = (obtained / max) * 10;
+      if (scaled >= 9) return "A+";
+      if (scaled >= 7) return "A";
+      if (scaled >= 5) return "B+";
+      if (scaled >= 3) return "B";
+      if (scaled >= 1) return "C";
+      return "D";
+    }
+
+    // Toggle embedded live Google Apps Script portal preview
+    function toggleLivePortalPreview(forceState) {
+      const section = document.getElementById("livePortalEmbedSection");
+      const iframe = document.getElementById("livePortalIframe");
+      const shouldShow = typeof forceState === "boolean" ? forceState : section.classList.contains("hidden");
+
+      if (shouldShow) {
+        if (!iframe.getAttribute("src") || iframe.getAttribute("src") === "about:blank") {
+          iframe.setAttribute("src", iframe.getAttribute("data-src"));
+        }
+        section.classList.remove("hidden");
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        section.classList.add("hidden");
+      }
+    }
+
+    function hideMarksheetSection() {
+      document.getElementById("marksheet-viewer").classList.add("hidden");
+    }
+
+    function showSearchFeedback(message) {
+      const box = document.getElementById("searchFeedback");
+      box.textContent = message;
+      box.classList.remove("hidden");
+    }
+
+    function clearSearchFeedback() {
+      const box = document.getElementById("searchFeedback");
+      box.textContent = "";
+      box.classList.add("hidden");
+    }
+
+    // Populate Official PDF Progress Card for Selected Student
+    function renderMarksheet(student) {
+      clearSearchFeedback();
+      document.getElementById("marksheet-viewer").classList.remove("hidden");
+      document.getElementById("currentStudentBanner").textContent = `${student.rollNo} - ${student.name.toUpperCase()}`;
+      document.getElementById("ms-name").textContent = `: ${student.name}`;
+      document.getElementById("ms-father").textContent = `: ${student.fatherName}`;
+      document.getElementById("ms-adm").textContent = `: ${student.admNo}`;
+      document.getElementById("ms-roll").textContent = `: ${student.rollNo}`;
+      document.getElementById("ms-dob").textContent = `: ${student.dob}`;
+      document.getElementById("ms-class").textContent = `: ${student.classSec}`;
+      document.getElementById("ms-address").textContent = `: ${student.address}`;
+
+      const tbody = document.getElementById("ms-subjects-body");
+      tbody.innerHTML = student.subjects.map(sub => {
+        const subObtained = sub.t1 + sub.t2 + sub.hy;
+        const grade = computeGrade(subObtained, 90);
+        return `
+          <tr>
+            <td class="text-left font-bold text-slate-900">${sub.name}</td>
+            <td>10</td>
+            <td class="font-semibold">${sub.t1}</td>
+            <td>10</td>
+            <td class="font-semibold">${sub.t2}</td>
+            <td>70</td>
+            <td class="font-semibold">${sub.hy}</td>
+            <td class="font-bold bg-slate-50">90</td>
+            <td class="font-extrabold text-royal-900 bg-slate-50">${subObtained}</td>
+            <td class="font-extrabold text-emerald-800">${grade}</td>
+          </tr>
+        `;
+      }).join("");
+
+      const overallGrade = computeGrade(student.obtainedTotal, student.maxTotal);
+
+      document.getElementById("ms-t1-total").textContent = student.t1Total;
+      document.getElementById("ms-t2-total").textContent = student.t2Total;
+      document.getElementById("ms-hy-total").textContent = student.hyTotal;
+      document.getElementById("ms-grand-obtained").textContent = student.obtainedTotal;
+      document.getElementById("ms-overall-grade").textContent = overallGrade;
+
+      document.getElementById("ms-summary-marks").textContent = `${student.obtainedTotal} / ${student.maxTotal}`;
+      document.getElementById("ms-summary-percent").textContent = student.percentage;
+      document.getElementById("ms-summary-result").textContent = student.result.toUpperCase();
+      document.getElementById("ms-summary-grade").textContent = overallGrade;
+      document.getElementById("ms-summary-perf").textContent = student.performance;
+    }
+
+    // Select a student by Roll Number
+    function selectStudent(rollNo, scrollToCard = true) {
+      const student = studentsData.find(s => s.rollNo === rollNo);
+      if (!student) return;
+      selectedRollNo = rollNo;
+      renderMarksheet(student);
+
+      if (scrollToCard) {
+        document.getElementById("marksheet-viewer").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    // Previous / Next Student Navigation
+    function navigateStudent(step) {
+      const idx = studentsData.findIndex(s => s.rollNo === selectedRollNo);
+      const nextIdx = (idx + step + studentsData.length) % studentsData.length;
+      selectStudent(studentsData[nextIdx].rollNo, false);
+    }
+
+    // Search by Roll No. or Student Name and open marksheet
+    function jumpToFirstMatch() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      if (!query) {
+        showSearchFeedback("Kripya Roll No. (1001-1014) ya Student Name darj karein.");
+        return;
+      }
+
+      const match = studentsData.find(s =>
+        String(s.rollNo).toLowerCase() === query ||
+        s.name.toLowerCase().includes(query) ||
+        s.admNo.toLowerCase() === query
+      );
+
+      if (match) {
+        selectStudent(match.rollNo, true);
+      } else {
+        document.getElementById("marksheet-viewer").classList.add("hidden");
+        showSearchFeedback("Koi student record nahi mila. Kripya Roll No. ya Name dobara check karein.");
+      }
+    }
+
+    // Source Code Modal Functions
+    function openSourceModal() {
+      const modal = document.getElementById("sourceModal");
+      const textarea = document.getElementById("sourceCodeTextarea");
+      textarea.value = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      modal.classList.remove("hidden");
+    }
+
+    function closeSourceModal() {
+      document.getElementById("sourceModal").classList.add("hidden");
+    }
+
+    function copyFullHtmlCode() {
+      const textarea = document.getElementById("sourceCodeTextarea");
+      textarea.select();
+      textarea.setSelectionRange(0, 999999);
+      document.execCommand("copy");
+      const btn = document.getElementById("copyCodeBtn");
+      btn.innerHTML = `<i class="fa-solid fa-check"></i> Copied Successfully!`;
+      setTimeout(() => {
+        btn.innerHTML = `<i class="fa-solid fa-copy"></i> Copy All Code`;
+      }, 2500);
+    }
+  </script>
+</body>
+</html>
